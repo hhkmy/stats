@@ -13,7 +13,7 @@
     "time": 362,
     "timeDay": 810,
     "timeWeek": 287,
-    "timeMonth": 286,
+    "timeMonth": 290,
     "timeYear": 343,
     "dailyMinutesDown": {
       "2026-01-29": 40,
@@ -35,8 +35,8 @@
     "time": 575,
     "timeDay": 841,
     "timeWeek": 310,
-    "timeMonth": 387,
-    "timeYear": 547,
+    "timeMonth": 388,
+    "timeYear": 546,
     "dailyMinutesDown": {
       "2026-01-18": 18,
       "2026-05-10": 105
@@ -48,7 +48,7 @@
     "icon": "https://raw.githubusercontent.com/ksvblog/stats/master/assets/upptime-icon.svg",
     "slug": "read-reading-contents",
     "status": "up",
-    "uptime": "72.47%",
+    "uptime": "72.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -56,8 +56,8 @@
     "time": 330,
     "timeDay": 910,
     "timeWeek": 388,
-    "timeMonth": 421,
-    "timeYear": 320,
+    "timeMonth": 425,
+    "timeYear": 321,
     "dailyMinutesDown": {
       "2026-01-29": 38,
       "2026-02-03": 51,
@@ -69,17 +69,19 @@
     "url": "https://stats.hhk.my.id",
     "icon": "https://raw.githubusercontent.com/ksvblog/stats/master/assets/upptime-icon.svg",
     "slug": "stats-uptime",
-    "status": "up",
+    "status": "down",
     "uptime": "96.13%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 267,
-    "timeDay": 426,
-    "timeWeek": 231,
-    "timeMonth": 247,
+    "timeDay": 257,
+    "timeWeek": 213,
+    "timeMonth": 241,
     "timeYear": 265,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-16": 0
+    }
   }
 ]
